@@ -1,12 +1,12 @@
-# Hi, I'm Victor Hugo
+# Hi, I'm Victor Hugo 👋
 
-**Aspiring Full-Stack Developer | Web Development | Software Engineering**
+### Aspiring Software Developer | Web Development | Full-Stack Development
 
-I'm a developer from Brazil interested in building useful digital products, web applications, and software solutions.
+I'm a Brazilian developer passionate about technology, software development, and building practical digital solutions.
 
-I enjoy turning ideas into functional projects, exploring new technologies, and continuously improving my development skills.
+I enjoy turning ideas into functional applications, solving problems through code, and continuously improving my technical skills.
 
-### Technologies & Tools
+## 🛠️ Technologies & Tools
 
 **Frontend**
 - HTML5
@@ -20,35 +20,44 @@ I enjoy turning ideas into functional projects, exploring new technologies, and 
 - Flask
 - Java
 
-**Tools**
+**Other Tools & Concepts**
 - Git & GitHub
 - REST APIs
 - JSON
+- Responsive Web Design
 
-### Featured Projects
+## 🚀 Featured Projects
 
-**[Ranch 22 Country Store](https://github.com/VictorHugo0112/ranch-22-country-store)**
+### [Giro — Business Management System](https://giro-controle-victo.victorhugo01122010.chatgpt.site)
 
-A full-stack e-commerce project built with React, Vite, and Python Flask. Includes user authentication, product management, and a shopping cart.
+A business management system concept focused on inventory, sales, stock movements, replenishment, and financial results.
 
-**[Jogo Online](https://github.com/VictorHugo0112/Jogo-online)**
+### [ZONA ZERO — Multiplayer Game](https://github.com/VictorHugo0112/Jogo-online)
 
-A JavaScript project focused on game development and server-side logic.
+A multiplayer survival game project focused on JavaScript server-side logic, player interactions, game mechanics, and real-time communication.
 
-**[Competi-o](https://github.com/VictorHugo0112/Competi-o)**
+### [Ranch 22 — E-commerce Platform](https://github.com/VictorHugo0112/ranch-22-country-store)
+
+A collaborative full-stack e-commerce project built with React, Vite, and Python Flask, featuring authentication, product management, and a shopping cart.
+
+### [Competi-o — Web Development](https://github.com/VictorHugo0112/Competi-o)
 
 A web development project built with HTML, CSS, and JavaScript.
 
-### Currently
+## 📚 Currently Learning
 
-- Improving my full-stack development skills.
-- Building projects to strengthen my portfolio.
-- Learning more about software architecture and backend development.
-- Exploring opportunities to work on international projects.
+- Full-stack development
+- Backend architecture
+- Software engineering principles
+- Building scalable web applications
 
-### Goals
+## 🎯 My Goals
 
-To become a software developer capable of building impactful products and contributing to projects around the world.
+My goal is to become a skilled software developer, create meaningful digital products, and contribute to projects with people from around the world.
+
+## 📫 Contact
+
+- GitHub: [@VictorHugo0112](https://github.com/VictorHugo0112)
 
 ---
 
